@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://raghuramsakamuri-rgb.github.io/Crumb-co/sitemap.xml

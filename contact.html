@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Crumb & Co. Bakery, Indiranagar</title>
+  <meta name="description" content="Contact Crumb & Co. in Indiranagar, Bangalore. Opening hours, address, phone, WhatsApp and an enquiry form.">
+  <meta property="og:title" content="Contact Us | Crumb & Co. Bakery, Indiranagar">
+  <meta property="og:description" content="Contact Crumb & Co. in Indiranagar, Bangalore. Opening hours, address, phone, WhatsApp and an enquiry form.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1689037676470-b72230d5236e?auto=format&fit=crop&q=75&w=1200&h=630">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a href="index.html" class="logo">Crumb <span>&amp;</span> Co.</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container">
+        <span class="label">Contact us</span>
+        <h1>Say hello</h1>
+        <p>Questions, cake orders or feedback, we'd love to hear from you.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div>
+          <ul class="contact-details">
+            <li><strong>Address</strong>12th Main Road, Indiranagar,<br>Bengaluru, Karnataka, India</li>
+            <li><strong>Phone</strong><a href="tel:+919876543210">+91 98765 43210</a> <span class="placeholder-note">(fictional placeholder)</span></li>
+            <li><strong>Email</strong><a href="mailto:hello@crumbandco.example">hello@crumbandco.example</a></li>
+            <li><strong>Opening hours</strong>Monday – Sunday, 8:00 AM – 9:00 PM</li>
+          </ul>
+          <a href="https://wa.me/919876543210?text=Hi%20Crumb%20%26%20Co.%2C%20I%20have%20a%20question." class="btn btn-whatsapp" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <p class="placeholder-note" style="margin-top:10px">WhatsApp uses a placeholder number (+91 98765 43210) for this demo.</p>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <h2 style="font-size:2rem">Send us a message</h2>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name *</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+              <span class="error-text" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+              <span class="error-text" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone (optional)</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel">
+              <span class="error-text" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="subject">Topic *</label>
+              <select id="subject" name="subject" required>
+                <option value="">Choose one</option>
+                <option>General question</option>
+                <option>Cake or party order</option>
+                <option>Feedback</option>
+                <option>Other</option>
+              </select>
+              <span class="error-text" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" required></textarea>
+            <span class="error-text" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="btn">Send message</button>
+          <div class="form-message" id="form-message" role="status"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-beige">
+      <div class="container">
+        <span class="label">Location</span>
+        <h2 style="margin-bottom:30px">Find us in Indiranagar</h2>
+        <div class="map-box">
+          <iframe src="https://www.google.com/maps?q=12th+Main+Road,+Indiranagar,+Bengaluru&amp;output=embed" title="Map of 12th Main Road, Indiranagar, Bengaluru" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <p class="map-caption">Illustrative location only. Crumb &amp; Co. is a fictional business, so the map shows 12th Main Road in general.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">Crumb <span>&amp;</span> Co.</a>
+          <p style="margin-top:12px">A small neighbourhood bakery in Indiranagar. Fresh bread, good coffee and something sweet, every day.</p>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li>12th Main Road, Indiranagar</li>
+            <li>Bengaluru, Karnataka</li>
+            <li>Open daily, 8 AM – 9 PM</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li><a href="mailto:hello@crumbandco.example">hello@crumbandco.example</a></li>
+            <li><a href="https://wa.me/919876543210" target="_blank" rel="noopener">WhatsApp us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" title="Placeholder link">Instagram</a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" title="Placeholder link">Facebook</a></li>
+            <li><a href="https://www.google.com/maps" target="_blank" rel="noopener" title="Placeholder link">Google Reviews</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span class="year">2026</span> Crumb &amp; Co.</span>
+        <span>Crumb &amp; Co. is a fictional bakery created for an academic project. Contact details and social links are placeholders.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
