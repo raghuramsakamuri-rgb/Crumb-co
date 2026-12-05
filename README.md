@@ -2,7 +2,7 @@
 
 A simple, responsive website for **Crumb & Co.**, a fictional neighbourhood bakery and café in Indiranagar, Bangalore. I built it for the IIM Bangalore Website Development project.
 
-> **Note:** Crumb & Co. is a fictional business. The phone number, WhatsApp number, email, social media links and map location are placeholders for academic purposes.
+> **Note:** Crumb & Co. is a fictional business. The email address, social media links and map location are placeholders for academic purposes.
 
 ## Pages
 
